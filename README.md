@@ -2,6 +2,8 @@
 
 A website to learn about space in Burmese.
 
+**Live:** https://kyallan.vercel.app
+
 This project uses no extra packages. You need Node.js 18 or newer to build and run it.
 
 ## Project files
@@ -21,7 +23,8 @@ kyallan/
 │   ├── build.mjs                # Build the site in dist/
 │   ├── validate-site.mjs        # Check the built site
 │   └── serve.mjs                # Run a local preview
-└── .github/workflows/deploy.yml # Build and deploy the site
+├── .github/workflows/deploy.yml # Build and deploy the site
+└── .github/workflows/lighthouse.yml # Performance/accessibility checks
 ```
 
 ## Run the site on your computer
