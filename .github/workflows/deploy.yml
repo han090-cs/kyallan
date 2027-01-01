@@ -39,7 +39,7 @@ jobs:
       # Snapshot files must survive between ephemeral GitHub-hosted runners.
       # The unique key lets each run save refreshed data while restore-keys reuse the previous snapshot.
       - name: Restore last valid API snapshots
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: data-cache
           key: kyallan-data-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
